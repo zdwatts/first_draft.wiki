@@ -18,3 +18,9 @@ The intended features for implementation are listed below.
 
 ## Likes
 - Users can access stories they have liked
+
+# Readme
+- GitHub repository will feature a readme to help visitors understand how to use the app properly
+
+## Heroku Deployment
+- App will be deployed via Heroku
