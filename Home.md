@@ -8,4 +8,4 @@ List of features implemented.
 ## [Database Schema](https://github.com/zdwatts/medium-clone/wiki/Database-Schema)
 Schema for medium-clone's PostgreSQL database.
 
-## [Backend Routes]
+## [Backend Routes](https://github.com/zdwatts/medium-clone/wiki/Backend-Routes)
