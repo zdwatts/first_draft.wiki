@@ -10,4 +10,4 @@ Schema for medium-clone's PostgreSQL database.
 
 ## [Backend Routes](https://github.com/zdwatts/medium-clone/wiki/Backend-Routes)
 
-## [Frontend Routes and Components]
+## [Frontend Routes and Components](https://github.com/zdwatts/medium-clone/wiki/Frontend-Routes-and-Components)
