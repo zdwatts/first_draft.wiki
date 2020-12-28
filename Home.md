@@ -9,3 +9,5 @@ List of features implemented.
 Schema for medium-clone's PostgreSQL database.
 
 ## [Backend Routes](https://github.com/zdwatts/medium-clone/wiki/Backend-Routes)
+
+## [Frontend Routes and Components]
