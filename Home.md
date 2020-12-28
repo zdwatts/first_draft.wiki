@@ -2,7 +2,7 @@ Welcome to the medium-clone wiki!
 
 This app is a clone of Medium.
 
-## [Feature List]
+## [Feature List](https://github.com/zdwatts/medium-clone/wiki/Feature-List)
 List of features implemented.
 
 ## [Database Schema]
