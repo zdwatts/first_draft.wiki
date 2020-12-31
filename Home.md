@@ -1,4 +1,4 @@
-Welcome to the medium-clone wiki!
+Welcome to the first_draft wiki!
 
 This app is a clone of Medium.
 
