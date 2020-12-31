@@ -6,7 +6,7 @@ This app is a clone of Medium.
 List of features implemented.
 
 ## [Database Schema](https://github.com/zdwatts/medium-clone/wiki/Database-Schema)
-Schema for medium-clone's PostgreSQL database.
+Schema for first_draft's PostgreSQL database.
 
 ## [Backend Routes](https://github.com/zdwatts/medium-clone/wiki/Backend-Routes)
 
