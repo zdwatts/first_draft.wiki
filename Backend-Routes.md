@@ -9,7 +9,8 @@ Welcome to the fist_draft wiki!
 - `GET /unauthorized` return unauthorized JSON when flask-login authentication fails
 
 ## `users`
-- `GET /api/users/:id/stories` gets all stories written by a specific user
+- `GET /api/users` gets all registered users
+- `GET /api/users/:id` gets all stories written by a specific user
 
 ## `stories`
 - `GET /api/stories` gets story creation form
