@@ -12,9 +12,9 @@ The intended features for implementation are listed below.
 - Users can comment on and like stories written by other users
 - Users can delete stories they have created
 
-## Follows and Feed
-- Users can follow other users
-- User feeds will display stories by users they follow
+## User Pages
+- Users can access their own profile page and those of other users
+- User page will display all stories written by the given user
 
 ## Likes
 - Users can access stories they have liked
