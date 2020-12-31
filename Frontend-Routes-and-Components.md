@@ -20,7 +20,7 @@ Welcome to the medium-clone wiki!
 ## Components
 - `Comment`
 - `CreateComment`
-- `Story
+- `Story`
 - `CreateStory`
 - `User`
 - `UserList`
